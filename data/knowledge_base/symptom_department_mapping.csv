@@ -1,0 +1,11 @@
+symptom,recommended_department,reason,urgency
+ankle pain,Orthopedics,Possible ligament or bone injury,Medium
+leg fracture,Orthopedics,Bone fracture may require imaging and treatment,High
+chest pain,Emergency Medicine,Chest pain can indicate serious condition,Critical
+difficulty breathing,Emergency Medicine,Breathing issues require immediate care,Critical
+fever,Internal Medicine,Possible infection or inflammation,Medium
+skin rash,Dermatology,Skin symptoms usually require dermatology evaluation,Low
+eye pain,Ophthalmology,Eye symptoms require specialist evaluation,Medium
+tooth pain,Dentistry,Dental symptoms require dentist consultation,Low
+stomach pain,Gastroenterology,Abdominal pain may involve digestive system,Medium
+headache,Neurology,Repeated severe headache may require neurological evaluation,Medium

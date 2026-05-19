@@ -1,0 +1,7 @@
+source_language,target_language,source_text,target_text,category,verified_by
+English,Tamil,I fell down and my ankle is broken.,நான் கீழே விழுந்ததில் என் கணுக்கால் முறிந்துவிட்டது.,injury,manual_google_check
+English,Tamil,I fell down and my ankle is swollen.,நான் கீழே விழுந்ததில் என் கணுக்கால் வீங்கிவிட்டது.,injury,manual_google_check
+English,Tamil,I have chest pain.,எனக்கு மார்பில் வலி உள்ளது.,emergency,manual_google_check
+English,Tamil,I need to see a doctor.,நான் மருத்துவரை பார்க்க வேண்டும்.,hospital,manual_google_check
+English,Chinese,I fell down and my ankle is broken.,我摔倒了，我的腳踝骨折了。,injury,manual_verified
+English,Chinese,I need to see a doctor.,我需要看醫生。,hospital,manual_verified

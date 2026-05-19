@@ -1,0 +1,6 @@
+name,city,address,department,phone,website,google_maps,description,latitude,longitude
+Shuang Ho Hospital,New Taipei,"No. 291, Zhongzheng Rd, Zhonghe District",Orthopedics,+886-2-2249-0088,https://shh.tmu.edu.tw,https://maps.google.com/?q=Shuang+Ho+Hospital,"Major emergency and orthopedic hospital.",24.9946,121.4932
+Far Eastern Memorial Hospital,New Taipei,"No. 21, Section 2, Nanya S Rd, Banqiao District",Cardiology,+886-2-8966-7000,https://www.femh.org.tw,https://maps.google.com/?q=Far+Eastern+Memorial+Hospital,"Advanced cardiology and emergency care.",25.0076,121.4597
+Taipei Tzu Chi Hospital,New Taipei,"No. 289, Jianguo Rd, Xindian District",Emergency Medicine,+886-2-6628-9779,https://taipei.tzuchi.com.tw,https://maps.google.com/?q=Taipei+Tzu+Chi+Hospital,"24-hour emergency and multilingual support.",24.9789,121.5394
+Mackay Memorial Hospital,Taipei,"No. 92, Section 2, Zhongshan N Rd",Neurology,+886-2-2543-3535,https://www.mmh.org.tw,https://maps.google.com/?q=Mackay+Memorial+Hospital,"Neurology and international patient center.",25.0576,121.5223
+Tri-Service General Hospital,Taipei,"No. 325, Section 2, Chenggong Rd",Emergency Medicine,+886-2-8792-3311,https://wwwv.tsgh.ndmctsgh.edu.tw,https://maps.google.com/?q=Tri-Service+General+Hospital,"Military and civilian emergency hospital.",25.0716,121.5900

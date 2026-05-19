@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2026-05-19T20:04:37",
+    "event_type": "assistant_query",
+    "payload": {
+      "query": "I have chest pain and breathing difficulty",
+      "recommended_department": "Emergency Medicine",
+      "emergency_severity": "Critical",
+      "evidence_status": "evidence_found"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T20:05:07",
+    "event_type": "translation",
+    "payload": {
+      "source_language": "English",
+      "target_language": "Chinese",
+      "translation_source": "verified_medical_translation",
+      "status": "verified_translation"
+    }
+  }
+]

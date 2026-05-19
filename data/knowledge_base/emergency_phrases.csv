@@ -1,0 +1,11 @@
+category,english,mandarin_pinyin,traditional_chinese,urgency
+Emergency,I need help immediately,Wǒ xūyào lìjí bāngzhù,我需要立即幫助,High
+Emergency,Please call an ambulance,Qǐng jiào jiùhùchē,請叫救護車,High
+Emergency,I cannot breathe,Wǒ bùnéng hūxī,我不能呼吸,Critical
+Emergency,I have severe chest pain,Wǒ xiōngkǒu hěn tòng,我胸口很痛,Critical
+Emergency,I think my ankle is fractured,Wǒ juéde wǒ de jiǎohuái gǔzhé le,我覺得我的腳踝骨折了,High
+Emergency,I fell down and injured my leg,Wǒ shuāidǎo le tuǐ shòushāng le,我摔倒了腿受傷了,High
+Hospital,I need to see a doctor,Wǒ xūyào kàn yīshēng,我需要看醫生,Medium
+Hospital,Where is the emergency room?,Jízhěnshì zài nǎlǐ?,急診室在哪裡？,Medium
+Hospital,I do not speak Chinese,Wǒ bú huì shuō zhōngwén,我不會說中文,Low
+Hospital,Can you speak English?,Nǐ huì shuō yīngwén ma?,你會說英文嗎？,Low

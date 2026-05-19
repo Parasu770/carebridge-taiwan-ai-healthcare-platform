@@ -1,0 +1,47 @@
+symptom,condition_type,recommended_department,urgency,reason,next_action,emergency_warning
+ankle pain,injury,Orthopedics,Medium,Ankle pain may involve bone joint ligament or muscle injury,Visit orthopedics if pain continues or walking is difficult,Go to ER if severe pain deformity swelling or unable to walk
+ankle swelling,injury,Orthopedics,High,Swelling after injury may indicate fracture sprain or ligament damage,Visit orthopedics or emergency department for X-ray if needed,Go to ER if unable to bear weight or severe swelling
+leg fracture,injury,Orthopedics,High,Possible broken bone requires urgent medical evaluation,Visit emergency department or orthopedics immediately,Go to ER immediately
+fell down,injury,Orthopedics,High,Fall injury may cause fracture sprain or soft tissue damage,Explain injury clearly and visit orthopedics,Go to ER if severe pain head injury bleeding or unable to move
+knee pain,injury,Orthopedics,Medium,Knee pain may involve joint ligament tendon or cartilage problems,Visit orthopedics if pain or swelling continues,Go to ER if severe injury deformity or unable to walk
+shoulder pain,injury,Orthopedics,Medium,Shoulder pain may involve muscle tendon joint or dislocation,Visit orthopedics if movement is limited,Go to ER if dislocation severe pain or accident injury
+back pain,musculoskeletal,Orthopedics,Medium,Back pain may involve spine muscle or nerve irritation,Visit orthopedics or rehabilitation medicine,Go to ER if leg weakness numbness or loss of bladder control
+neck pain,musculoskeletal,Orthopedics,Medium,Neck pain may be muscle strain or spine-related,Visit orthopedics if persistent,Go to ER if after accident or with numbness weakness
+chest pain,emergency,Emergency Medicine,Critical,Chest pain may indicate heart lung or serious emergency condition,Go to emergency department immediately,Go to ER immediately
+difficulty breathing,emergency,Emergency Medicine,Critical,Breathing difficulty can be life threatening,Call ambulance or go to emergency department immediately,Go to ER immediately
+shortness of breath,emergency,Emergency Medicine,Critical,Shortness of breath may indicate serious respiratory or cardiac problem,Seek emergency care immediately,Go to ER immediately
+severe bleeding,emergency,Emergency Medicine,Critical,Heavy bleeding requires urgent medical care,Apply pressure and go to emergency department,Go to ER immediately
+unconscious,emergency,Emergency Medicine,Critical,Unconsciousness is a medical emergency,Call ambulance immediately,Go to ER immediately
+seizure,emergency,Emergency Medicine,Critical,Seizure requires urgent medical evaluation,Call ambulance or go to emergency department,Go to ER immediately
+stroke symptoms,emergency,Emergency Medicine,Critical,Face drooping arm weakness or speech difficulty may indicate stroke,Call ambulance immediately,Go to ER immediately
+high fever,infection,Internal Medicine,High,High fever may indicate infection or inflammatory condition,Visit internal medicine or emergency if severe,Go to ER if fever with confusion breathing difficulty chest pain or stiff neck
+fever,infection,Internal Medicine,Medium,Fever commonly indicates infection inflammation or illness,Visit internal medicine if fever persists,Go to ER if very high fever or severe symptoms
+cough,respiratory,Internal Medicine,Low,Cough may be due to cold flu allergy or respiratory infection,Visit internal medicine if persistent or worsening,Go to ER if breathing difficulty chest pain or coughing blood
+cold,respiratory,Internal Medicine,Low,Cold symptoms are usually respiratory infection related,Rest and visit doctor if symptoms persist,Go to ER if breathing difficulty or severe weakness
+sore throat,respiratory,ENT,Low,Sore throat may involve throat infection or irritation,Visit ENT or internal medicine if persistent,Go urgently if difficulty swallowing or breathing
+ear pain,ENT,ENT,Medium,Ear pain may indicate infection or ear inflammation,Visit ENT specialist,Go to ER if severe pain dizziness or high fever
+nose bleeding,ENT,ENT,Medium,Nose bleeding may be due to dryness injury or blood pressure issues,Visit ENT if repeated,Go to ER if bleeding does not stop
+stomach pain,digestive,Gastroenterology,Medium,Abdominal pain may involve digestive system problems,Visit gastroenterology or internal medicine,Go to ER if severe pain vomiting blood or black stool
+abdominal pain,digestive,Gastroenterology,Medium,Abdominal pain has many causes including stomach intestine liver or appendix issues,Visit gastroenterology,Go to ER if severe sudden pain or fever
+vomiting,digestive,Gastroenterology,Medium,Vomiting may be due to infection food poisoning or digestive disorder,Visit gastroenterology if persistent,Go to ER if dehydration blood vomiting or severe pain
+diarrhea,digestive,Gastroenterology,Medium,Diarrhea may be infection or food-related,Drink fluids and visit doctor if persistent,Go to ER if blood in stool dehydration or high fever
+nausea,digestive,Gastroenterology,Low,Nausea may involve stomach digestion medication or infection,Visit doctor if persistent,Go to ER if severe dehydration or chest pain
+skin rash,skin,Dermatology,Low,Skin rash may be allergy infection or inflammation,Visit dermatology,Go urgently if rash with breathing difficulty or facial swelling
+itching,skin,Dermatology,Low,Itching may be allergy skin dryness or irritation,Visit dermatology if persistent,Go to ER if allergic reaction with breathing difficulty
+acne,skin,Dermatology,Low,Acne is commonly treated by dermatology,Visit dermatology,Not usually emergency
+burn injury,skin,Emergency Medicine,High,Burns may damage skin and deeper tissues,Visit emergency or dermatology depending severity,Go to ER if large deep chemical or face burn
+eye pain,eye,Ophthalmology,Medium,Eye pain requires eye specialist evaluation,Visit ophthalmology,Go to ER if vision loss or eye injury
+blurred vision,eye,Ophthalmology,High,Blurred vision may indicate eye or neurological issue,Visit ophthalmology urgently,Go to ER if sudden vision loss
+red eye,eye,Ophthalmology,Low,Red eye may be infection allergy or irritation,Visit ophthalmology if persistent,Go urgently if pain or vision changes
+tooth pain,dental,Dentistry,Low,Tooth pain may be cavity infection or gum problem,Visit dentist,Go urgently if facial swelling fever or severe pain
+gum pain,dental,Dentistry,Low,Gum pain may indicate gum infection or dental problem,Visit dentist,Go urgently if swelling fever or pus
+headache,neurology,Neurology,Medium,Headache may be migraine stress infection or neurological issue,Visit neurology or internal medicine if repeated,Go to ER if sudden worst headache weakness or confusion
+migraine,neurology,Neurology,Medium,Migraine is a neurological headache condition,Visit neurology,Go to ER if sudden severe headache or neurological symptoms
+numbness,neurology,Neurology,High,Numbness may involve nerve brain or spine problems,Visit neurology urgently,Go to ER if one-sided weakness speech problem or face drooping
+dizziness,neurology,Neurology,Medium,Dizziness may involve ear blood pressure or neurological issue,Visit internal medicine ENT or neurology,Go to ER if fainting chest pain or stroke symptoms
+pregnancy pain,pregnancy,Obstetrics and Gynecology,High,Pain during pregnancy requires obstetric evaluation,Visit OB-GYN urgently,Go to ER if bleeding severe pain or reduced fetal movement
+menstrual pain,women_health,Obstetrics and Gynecology,Low,Menstrual pain may be gynecological condition if severe,Visit OB-GYN if severe or abnormal,Go urgently if severe sudden pain or heavy bleeding
+urinary pain,urology,Urology,Medium,Painful urination may indicate urinary tract infection,Visit urology or internal medicine,Go to ER if fever back pain or blood in urine
+blood in urine,urology,Urology,High,Blood in urine requires medical evaluation,Visit urology urgently,Go to ER if severe pain fever or unable to urinate
+anxiety,mental_health,Psychiatry,Medium,Anxiety may require mental health support,Visit psychiatry or counseling service,Go to ER if self-harm thoughts or panic with chest pain
+depression,mental_health,Psychiatry,Medium,Depression requires mental health evaluation and support,Visit psychiatry or counseling service,Go to ER if self-harm thoughts
