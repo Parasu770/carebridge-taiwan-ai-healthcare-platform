@@ -28,3 +28,9 @@ outputs/
 # OS
 .DS_Store
 Thumbs.db
+
+# Large processed datasets
+data/processed/translation_pairs_clean.csv
+data/processed/*.csv
+data/archive_unwanted/
+models/
